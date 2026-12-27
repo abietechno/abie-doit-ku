@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Do-IT abie</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_pockets">Kantong</string>
+    <string name="nav_transactions">Transaksi</string>
+    <string name="nav_reports">Laporan</string>
+    <string name="nav_settings">Lainnya</string>
+    <string name="action_income">Pemasukan</string>
+    <string name="action_expense">Pengeluaran</string>
+    <string name="action_sync">Sinkronkan</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_edit">Ubah</string>
+    <string name="recap_banner_title">Yuk, cek Laporan Bulan Ini!</string>
+    <string name="recap_banner_subtitle">Grafik interaktif &amp; ringkasan otomatis keluarga</string>
+    <string name="label_last_activity">Aktivitas Terakhir</string>
+    <string name="label_recent_transactions">Transaksi Terbaru</string>
+    <string name="label_see_all">Lihat Semua</string>
+    <string name="label_spotlight">Sorotan Keluarga</string>
+    <string name="label_sheets_status_local">Mode Lokal</string>
+    <string name="label_sheets_status_connected">Terhubung ke Sheets</string>
+    <string name="label_sheets_status_syncing">Menyinkronkan…</string>
+    <string name="label_sheets_status_error">Gagal Sinkron</string>
+    <string name="empty_transactions_title">Belum ada transaksi</string>
+    <string name="empty_transactions_subtitle">Catat pemasukan atau pengeluaran pertama keluarga dengan tombol di atas.</string>
+    <string name="empty_reports_title">Belum ada data bulan ini</string>
+    <string name="empty_reports_subtitle">Tambahkan catatan harian agar grafik &amp; laporan bulanan otomatis terbentuk.</string>
+</resources>

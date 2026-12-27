@@ -1,0 +1,6 @@
+{
+  "name": "Do-IT abie",
+  "description": "Aplikasi pencatat keuangan keluarga bergaya Cupertino & Jago dengan dark mode, laporan bulanan otomatis, grafik interaktif, dan sinkronisasi Google Sheets via Apps Script.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
